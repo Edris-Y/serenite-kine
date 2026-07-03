@@ -1,0 +1,271 @@
+﻿<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contact & Rendez-vous - Sérénité Kiné</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="css/styles.css" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script src="js/tailwind.config.js"></script>
+</head>
+<body class="bg-background text-on-surface antialiased font-body-md">
+
+<div id="scroll-progress"></div>
+
+<!-- Header -->
+<header id="main-header" class="glass-header fixed top-0 w-full z-50 shadow-sm transition-all duration-300">
+  <nav class="flex justify-between items-center px-gutter py-4 max-w-container-max mx-auto">
+    <a href="index.html" class="font-headline-md text-headline-md text-primary tracking-tight hover:opacity-80 transition-opacity">Sérénité Kiné</a>
+    <div class="hidden md:flex gap-8 font-body-md text-body-md items-center">
+      <a class="text-on-surface-variant hover:text-primary transition-colors duration-300" href="index.html">Accueil</a>
+      <a class="text-on-surface-variant hover:text-primary transition-colors duration-300" href="services.html">Services</a>
+      <a class="text-on-surface-variant hover:text-primary transition-colors duration-300" href="cabinet.html">Le Cabinet</a>
+      <a class="text-on-surface-variant hover:text-primary transition-colors duration-300" href="tarifs.html">Tarifs</a>
+      <a class="nav-active" href="contact.html">Contact</a>
+    </div>
+    <div class="flex items-center gap-3">
+      <a href="contact.html" class="hidden md:block bg-[#588157] text-white px-6 py-2.5 rounded-full font-label-md text-label-md hover:opacity-90 transition-all btn-ripple shadow-sm">
+        Prendre RDV
+      </a>
+      <button id="mobile-menu-btn" class="md:hidden text-primary p-2" aria-label="Menu">
+        <span class="material-symbols-outlined">menu</span>
+      </button>
+    </div>
+  </nav>
+  <div id="mobile-menu" class="md:hidden bg-[#DAD7CD]/96 backdrop-blur-md px-gutter border-t border-outline-variant/20">
+    <nav class="flex flex-col gap-1 py-4">
+      <a href="index.html" class="text-on-surface-variant hover:text-primary py-3 px-2 rounded-lg hover:bg-surface-container transition-all">Accueil</a>
+      <a href="services.html" class="text-on-surface-variant hover:text-primary py-3 px-2 rounded-lg hover:bg-surface-container transition-all">Services</a>
+      <a href="cabinet.html" class="text-on-surface-variant hover:text-primary py-3 px-2 rounded-lg hover:bg-surface-container transition-all">Le Cabinet</a>
+      <a href="tarifs.html" class="text-on-surface-variant hover:text-primary py-3 px-2 rounded-lg hover:bg-surface-container transition-all">Tarifs</a>
+      <a href="contact.html" class="text-primary font-bold py-3 px-2 rounded-lg bg-primary-fixed/20">Contact</a>
+      <a href="contact.html" class="mt-2 bg-[#588157] text-white font-label-md text-label-md px-6 py-3 rounded-full hover:opacity-90 transition-all text-center btn-ripple">Prendre RDV</a>
+    </nav>
+  </div>
+</header>
+
+<main class="pt-32 pb-section-gap px-margin-mobile md:px-gutter max-w-container-max mx-auto">
+
+  <!-- Hero -->
+  <section class="text-center mb-16 md:mb-20">
+    <span class="reveal inline-block bg-secondary-container text-on-secondary-container text-sm font-semibold px-4 py-1.5 rounded-full mb-6 tracking-wide">
+      Disponible du lun. au ven.
+    </span>
+    <h1 class="reveal font-display-lg text-[40px] md:text-[56px] leading-[48px] md:leading-[64px] font-bold text-primary mb-6">Contact & Rendez-vous</h1>
+    <p class="reveal font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
+      Prenez rendez-vous en ligne ou contactez-nous pour toute question administrative. Notre équipe est là pour vous accompagner.
+    </p>
+  </section>
+
+  <!-- Bento Grid -->
+  <div class="grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-8">
+
+    <!-- Module de réservation -->
+    <div class="reveal-left md:col-span-8 bg-surface-container-lowest rounded-xl shadow-sm border border-[#A3B18A]/30 p-6 md:p-8 relative overflow-hidden">
+      <div class="absolute top-0 right-0 w-64 h-64 bg-primary-fixed-dim/20 rounded-full blur-3xl -mr-32 -mt-32 pointer-events-none orb-1"></div>
+      <h2 class="font-headline-md text-headline-md text-primary mb-8 flex items-center gap-3">
+        <span class="material-symbols-outlined text-[#588157]" style="font-variation-settings:'FILL' 1;">calendar_month</span>
+        Réserver une consultation
+      </h2>
+
+      <div class="space-y-6">
+        <!-- Sélection praticien -->
+        <div>
+          <label class="block font-label-md text-label-md text-on-surface-variant mb-3">Choisissez un praticien</label>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <button class="practitioner-btn flex items-center gap-4 p-4 rounded-lg border-2 border-[#588157] bg-primary-fixed/10 text-left transition-all hover:shadow-sm">
+              <img class="w-12 h-12 rounded-full object-cover"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuASF5F_OBtSbrTK1ZYzv-Bat6eb1V8hYj4pQzc3Ape-HHXXqo1F7uigdzbpJ7sdBeFHtux_pmTw1X1RG0QE44UrvzaeeT7du5_vDGvHEgT5E-qkyKa1Q6QzIALHwRACYJLn-2X9-eL71KbWhHY5qp-I_eukIs9JNbucrEtmHxJNI10_-6sv3UJD6Lnx7a6Fzg3N7E4ax9J1lTdMy6K1N3qs1CxRTw909HVqiMeQLwQ8ydd0EtN6VMuhqA"/>
+              <div>
+                <div class="font-semibold text-primary">Dr. Sophie Laurent</div>
+                <div class="text-sm text-on-surface-variant">Kinésithérapeute D.E.</div>
+              </div>
+            </button>
+            <button class="practitioner-btn flex items-center gap-4 p-4 rounded-lg border border-[#DAD7CD] text-left transition-all hover:border-[#588157] hover:shadow-sm">
+              <img class="w-12 h-12 rounded-full object-cover"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDKlJCMTZ5UFMPLDzlsWBhA2F6bt1Uzuf9i03HsjS-FEg8IYgB-GlVryQPVGvGPPFEJobXcxmfNn1k2tZteo50I9iNHWpbutvuWHV5xlmTH_mNWayvcH1Bf-v_hinEcRBivlbJMoMdt5WQr7qvkxm50cIL-AqP4F4IpOJiODYKrj-ACFV-iOTkNvXCy_FAgkZFVG3YXXytsVJgmZvgZT2dvYzo7-ZX1fb5sAJOyD1n9QVpOuva0fUOaWg"/>
+              <div>
+                <div class="font-semibold text-primary">Marc Dubois</div>
+                <div class="text-sm text-on-surface-variant">Kinésithérapeute D.E.</div>
+              </div>
+            </button>
+          </div>
+        </div>
+
+        <!-- Disponibilités -->
+        <div>
+          <div class="flex justify-between items-center mb-4">
+            <label class="font-label-md text-label-md text-on-surface-variant">Disponibilités</label>
+            <div class="flex gap-2 items-center">
+              <button class="p-2 rounded-full hover:bg-surface-variant text-primary transition-colors"><span class="material-symbols-outlined">chevron_left</span></button>
+              <span class="font-semibold text-primary">Octobre 2024</span>
+              <button class="p-2 rounded-full hover:bg-surface-variant text-primary transition-colors"><span class="material-symbols-outlined">chevron_right</span></button>
+            </div>
+          </div>
+          <div class="grid grid-cols-5 gap-2 text-center mb-3">
+            <div class="text-sm text-on-surface-variant font-semibold">Lun</div>
+            <div class="text-sm text-on-surface-variant font-semibold">Mar</div>
+            <div class="text-sm text-on-surface-variant font-semibold">Mer</div>
+            <div class="text-sm text-on-surface-variant font-semibold">Jeu</div>
+            <div class="text-sm text-on-surface-variant font-semibold">Ven</div>
+          </div>
+          <div class="grid grid-cols-5 gap-3">
+            <div class="space-y-2">
+              <div class="text-center font-semibold text-on-surface mb-1 text-sm">14</div>
+              <button class="time-slot w-full py-2 text-sm border border-[#DAD7CD] rounded-lg hover:border-[#588157] hover:text-[#588157] transition-all">09:00</button>
+              <button class="time-slot w-full py-2 text-sm border border-[#DAD7CD] rounded-lg hover:border-[#588157] hover:text-[#588157] transition-all">10:30</button>
+              <button class="time-slot w-full py-2 text-sm border border-[#DAD7CD] rounded-lg hover:border-[#588157] hover:text-[#588157] transition-all">14:00</button>
+            </div>
+            <div class="space-y-2">
+              <div class="text-center font-semibold text-on-surface mb-1 text-sm">15</div>
+              <button class="time-slot w-full py-2 text-sm border border-[#DAD7CD] rounded-lg hover:border-[#588157] hover:text-[#588157] transition-all">11:00</button>
+              <button class="time-slot w-full py-2 text-sm border border-[#DAD7CD] rounded-lg hover:border-[#588157] hover:text-[#588157] transition-all">15:30</button>
+            </div>
+            <div class="space-y-2">
+              <div class="text-center font-semibold text-on-surface mb-1 text-sm">16</div>
+              <div class="w-full py-2 text-sm text-outline-variant bg-surface-container-low rounded-lg text-center cursor-not-allowed">Complet</div>
+            </div>
+            <div class="space-y-2">
+              <div class="text-center font-semibold text-on-surface mb-1 text-sm">17</div>
+              <button class="time-slot w-full py-2 text-sm border border-[#DAD7CD] rounded-lg hover:border-[#588157] hover:text-[#588157] transition-all">08:30</button>
+              <button class="time-slot w-full py-2 text-sm border border-[#DAD7CD] rounded-lg hover:border-[#588157] hover:text-[#588157] transition-all">16:00</button>
+            </div>
+            <div class="space-y-2">
+              <div class="text-center font-semibold text-on-surface mb-1 text-sm">18</div>
+              <button class="time-slot w-full py-2 text-sm border border-[#DAD7CD] rounded-lg hover:border-[#588157] hover:text-[#588157] transition-all">09:30</button>
+              <button class="time-slot w-full py-2 text-sm border border-[#DAD7CD] rounded-lg hover:border-[#588157] hover:text-[#588157] transition-all">11:30</button>
+            </div>
+          </div>
+        </div>
+
+        <button class="w-full bg-[#588157] text-white font-label-md text-label-md py-4 rounded-full hover:opacity-90 transition-all btn-ripple shadow-sm mt-2">
+          Confirmer le rendez-vous
+        </button>
+      </div>
+    </div>
+
+    <!-- Formulaire de contact -->
+    <div class="reveal-right stagger-1 md:col-span-4 bg-primary-container text-on-primary-container rounded-xl shadow-lg p-6 md:p-8 flex flex-col">
+      <h3 class="font-headline-md text-headline-md mb-2">Une question ?</h3>
+      <p class="text-on-primary-container/80 mb-6 text-sm">Pour toute demande administrative ou question générale.</p>
+      <form class="space-y-4 flex-grow">
+        <div>
+          <input class="w-full bg-white/10 border border-white/20 rounded-lg px-4 py-3 text-white placeholder-white/50 focus:outline-none focus:border-white focus:bg-white/20 transition-all"
+            placeholder="Nom complet" type="text" autocomplete="name"/>
+        </div>
+        <div>
+          <input class="w-full bg-white/10 border border-white/20 rounded-lg px-4 py-3 text-white placeholder-white/50 focus:outline-none focus:border-white focus:bg-white/20 transition-all"
+            placeholder="Adresse email" type="email" autocomplete="email"/>
+        </div>
+        <div>
+          <input class="w-full bg-white/10 border border-white/20 rounded-lg px-4 py-3 text-white placeholder-white/50 focus:outline-none focus:border-white focus:bg-white/20 transition-all"
+            placeholder="Téléphone (optionnel)" type="tel" autocomplete="tel"/>
+        </div>
+        <div>
+          <textarea class="w-full bg-white/10 border border-white/20 rounded-lg px-4 py-3 text-white placeholder-white/50 focus:outline-none focus:border-white focus:bg-white/20 transition-all resize-none"
+            placeholder="Votre message..." rows="4"></textarea>
+        </div>
+        <button class="w-full bg-white text-primary font-semibold py-3 rounded-full hover:bg-surface-container transition-colors btn-ripple" type="button">
+          Envoyer le message
+        </button>
+      </form>
+      <!-- Infos rapides -->
+      <div class="mt-6 pt-6 border-t border-white/20 space-y-3">
+        <div class="flex items-center gap-3 text-on-primary-container/80 text-sm">
+          <span class="material-symbols-outlined text-base">schedule</span>
+          Lun – Ven : 8h00 – 19h00
+        </div>
+        <div class="flex items-center gap-3 text-on-primary-container/80 text-sm">
+          <span class="material-symbols-outlined text-base">phone</span>
+          01 23 45 67 89
+        </div>
+      </div>
+    </div>
+
+    <!-- Localisation -->
+    <div class="reveal md:col-span-12 grid grid-cols-1 md:grid-cols-2 gap-8 mt-4">
+      <!-- Info -->
+      <div class="bg-surface-container-lowest rounded-xl shadow-sm border border-[#A3B18A]/30 p-6 flex flex-col justify-center card-hover">
+        <h3 class="font-headline-md text-headline-md text-primary mb-6">Venir au cabinet</h3>
+        <div class="space-y-5">
+          <div class="reveal stagger-1 flex items-start gap-4">
+            <span class="material-symbols-outlined text-[#588157] mt-0.5 flex-shrink-0" style="font-variation-settings:'FILL' 1;">location_on</span>
+            <div>
+              <p class="font-semibold text-on-surface">15 Avenue de la Sérénité</p>
+              <p class="text-on-surface-variant">75015 Paris, France</p>
+            </div>
+          </div>
+          <div class="reveal stagger-2 flex items-start gap-4">
+            <span class="material-symbols-outlined text-[#588157] mt-0.5 flex-shrink-0" style="font-variation-settings:'FILL' 1;">directions_car</span>
+            <div>
+              <p class="font-semibold text-on-surface">Parking</p>
+              <p class="text-on-surface-variant">Places gratuites devant le cabinet. Parking public à 50m.</p>
+            </div>
+          </div>
+          <div class="reveal stagger-3 flex items-start gap-4">
+            <span class="material-symbols-outlined text-[#588157] mt-0.5 flex-shrink-0" style="font-variation-settings:'FILL' 1;">train</span>
+            <div>
+              <p class="font-semibold text-on-surface">Transports en commun</p>
+              <p class="text-on-surface-variant">Métro ligne 12 — Station Vaugirard · Bus 89, 95</p>
+            </div>
+          </div>
+          <div class="reveal stagger-4 flex items-start gap-4">
+            <span class="material-symbols-outlined text-[#588157] mt-0.5 flex-shrink-0" style="font-variation-settings:'FILL' 1;">accessible</span>
+            <div>
+              <p class="font-semibold text-on-surface">Accessibilité PMR</p>
+              <p class="text-on-surface-variant">Cabinet entièrement accessible aux personnes à mobilité réduite.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Carte -->
+      <div class="reveal-right h-64 md:h-auto rounded-xl overflow-hidden shadow-sm relative group">
+        <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+          src="https://lh3.googleusercontent.com/aida-public/AB6AXuBL3RZtoVcSs75I_r05KABKq5vITwGG6RtLyu6TSymupIKTAMYCyMWrKqhyD5KB5f5TIpQnMkhzEPXfszIrNBlkr86Tm4QpFWI1dkaYBNunFM9VBoiugpH3XWH-k4DkbMhha8YTAb5_K8KuKPg5y6ep2AEw9u7l-rL1uNJlTPS1e_M3G99TBZ9iywmHn6uWxDIIIYgHJxI79M5p6KEReWunnYjqBGchbCuZZx-uJOTp_pHmcnBh_81KYQ"/>
+        <div class="absolute inset-0 bg-primary/10 pointer-events-none mix-blend-overlay"></div>
+        <div class="absolute bottom-4 left-4 bg-white/85 backdrop-blur-sm px-4 py-2 rounded-full text-sm font-semibold text-primary flex items-center gap-2">
+          <span class="material-symbols-outlined text-sm" style="font-variation-settings:'FILL' 1;">location_on</span>
+          15 Av. de la Sérénité, Paris 15e
+        </div>
+      </div>
+    </div>
+
+  </div>
+</main>
+
+<!-- Chat flottant -->
+<div class="fixed bottom-6 right-6 z-50">
+  <button class="chat-btn bg-primary text-on-primary rounded-full w-14 h-14 shadow-lg hover:scale-110 transition-transform duration-300 flex items-center justify-center relative group" aria-label="Chat">
+    <span class="material-symbols-outlined fill">chat</span>
+    <div class="absolute bottom-16 right-0 bg-primary-container text-on-primary-container p-3 rounded-xl shadow-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 w-48 pointer-events-none">
+      <div class="font-semibold text-sm mb-1">Besoin d'aide ?</div>
+      <div class="text-xs opacity-80">Posez vos questions ici</div>
+    </div>
+  </button>
+</div>
+
+<!-- Footer -->
+<footer class="w-full rounded-t-xl bg-tertiary mt-section-gap">
+  <div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-gutter py-16 max-w-container-max mx-auto">
+    <div>
+      <a href="index.html" class="font-headline-md text-headline-md text-tertiary-fixed mb-3 block">Sérénité Kiné</a>
+      <p class="font-body-md text-body-md text-tertiary-fixed/80">© 2024 Sérénité Kiné. Cabinet accessible PMR.</p>
+    </div>
+    <div class="md:col-span-3 flex flex-col sm:flex-row gap-4 sm:gap-8 sm:justify-end items-start sm:items-center">
+      <a class="font-body-md text-body-md text-tertiary-fixed/80 hover:text-on-tertiary-container transition-colors" href="#">Mentions Légales</a>
+      <a class="font-body-md text-body-md text-tertiary-fixed/80 hover:text-on-tertiary-container transition-colors" href="#">Politique de Confidentialité</a>
+      <a class="font-body-md text-body-md text-tertiary-fixed/80 hover:text-on-tertiary-container transition-colors" href="#">Plan du site</a>
+      <a class="font-body-md text-body-md text-tertiary-fixed/80 hover:text-on-tertiary-container transition-colors" href="#">Accessibilité</a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>
+
+

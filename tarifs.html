@@ -1,0 +1,290 @@
+﻿<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Tarifs & Infos Pratiques - Sérénité Kiné</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="css/styles.css" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script src="js/tailwind.config.js"></script>
+</head>
+<body class="bg-background text-on-surface font-body-md antialiased min-h-screen flex flex-col">
+
+<div id="scroll-progress"></div>
+
+<!-- Header -->
+<header id="main-header" class="glass-header fixed top-0 w-full z-50 shadow-sm transition-all duration-300">
+  <nav class="flex justify-between items-center px-gutter py-4 max-w-container-max mx-auto">
+    <a href="index.html" class="font-headline-md text-headline-md text-primary tracking-tight hover:opacity-80 transition-opacity">Sérénité Kiné</a>
+    <div class="hidden md:flex gap-8 items-center font-body-md text-body-md">
+      <a class="text-on-surface-variant hover:text-primary transition-colors duration-300" href="index.html">Accueil</a>
+      <a class="text-on-surface-variant hover:text-primary transition-colors duration-300" href="services.html">Services</a>
+      <a class="text-on-surface-variant hover:text-primary transition-colors duration-300" href="cabinet.html">Le Cabinet</a>
+      <a class="nav-active" href="tarifs.html">Tarifs</a>
+      <a class="text-on-surface-variant hover:text-primary transition-colors duration-300" href="contact.html">Contact</a>
+    </div>
+    <div class="flex items-center gap-3">
+      <a href="contact.html" class="hidden md:block bg-[#588157] text-white px-6 py-2.5 rounded-full font-label-md text-label-md hover:opacity-90 transition-all btn-ripple">
+        Prendre RDV
+      </a>
+      <button id="mobile-menu-btn" class="md:hidden text-primary p-2" aria-label="Menu">
+        <span class="material-symbols-outlined">menu</span>
+      </button>
+    </div>
+  </nav>
+  <div id="mobile-menu" class="md:hidden bg-[#DAD7CD]/96 backdrop-blur-md px-gutter border-t border-outline-variant/20">
+    <nav class="flex flex-col gap-1 py-4">
+      <a href="index.html" class="text-on-surface-variant hover:text-primary py-3 px-2 rounded-lg hover:bg-surface-container transition-all">Accueil</a>
+      <a href="services.html" class="text-on-surface-variant hover:text-primary py-3 px-2 rounded-lg hover:bg-surface-container transition-all">Services</a>
+      <a href="cabinet.html" class="text-on-surface-variant hover:text-primary py-3 px-2 rounded-lg hover:bg-surface-container transition-all">Le Cabinet</a>
+      <a href="tarifs.html" class="text-primary font-bold py-3 px-2 rounded-lg bg-primary-fixed/20">Tarifs</a>
+      <a href="contact.html" class="text-on-surface-variant hover:text-primary py-3 px-2 rounded-lg hover:bg-surface-container transition-all">Contact</a>
+      <a href="contact.html" class="mt-2 bg-[#588157] text-white font-label-md text-label-md px-6 py-3 rounded-full hover:opacity-90 transition-all text-center btn-ripple">Prendre RDV</a>
+    </nav>
+  </div>
+</header>
+
+<main class="flex-grow w-full max-w-container-max mx-auto px-margin-mobile md:px-gutter py-section-gap pt-32 relative">
+
+  <!-- Hero -->
+  <section class="mb-section-gap text-center max-w-3xl mx-auto">
+    <span class="reveal inline-block bg-secondary-container text-on-secondary-container text-sm font-semibold px-4 py-1.5 rounded-full mb-6 tracking-wide">
+      Transparence & clarté
+    </span>
+    <h1 class="reveal font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-6">Tarifs & Informations Pratiques</h1>
+    <p class="reveal font-body-lg text-body-lg text-on-surface-variant">
+      Retrouvez ici toutes les informations nécessaires concernant nos honoraires et le déroulement de votre prise en charge.
+    </p>
+  </section>
+
+  <!-- Info rapide -->
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-16">
+    <div class="reveal stagger-1 flex gap-4 p-5 bg-surface-container-lowest rounded-xl border border-[#A3B18A]/30 card-hover">
+      <span class="material-symbols-outlined text-[#588157] text-3xl flex-shrink-0" style="font-variation-settings:'FILL' 1;">credit_card</span>
+      <div>
+        <p class="font-label-md text-label-md text-on-surface mb-1">Tiers-payant accepté</p>
+        <p class="font-body-md text-body-md text-on-surface-variant text-sm">Sur la part Sécu & Mutuelle</p>
+      </div>
+    </div>
+    <div class="reveal stagger-2 flex gap-4 p-5 bg-surface-container-lowest rounded-xl border border-[#A3B18A]/30 card-hover">
+      <span class="material-symbols-outlined text-[#588157] text-3xl flex-shrink-0" style="font-variation-settings:'FILL' 1;">verified_user</span>
+      <div>
+        <p class="font-label-md text-label-md text-on-surface mb-1">Secteur 1 conventionné</p>
+        <p class="font-body-md text-body-md text-on-surface-variant text-sm">Tarifs Sécurité Sociale</p>
+      </div>
+    </div>
+    <div class="reveal stagger-3 flex gap-4 p-5 bg-surface-container-lowest rounded-xl border border-[#A3B18A]/30 card-hover">
+      <span class="material-symbols-outlined text-[#588157] text-3xl flex-shrink-0" style="font-variation-settings:'FILL' 1;">schedule</span>
+      <div>
+        <p class="font-label-md text-label-md text-on-surface mb-1">RDV en ligne 24h/24</p>
+        <p class="font-body-md text-body-md text-on-surface-variant text-sm">Réponse sous 24h</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bento Grid Tarifs -->
+  <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+
+    <!-- Honoraires conventionnés -->
+    <div class="reveal-left md:col-span-8 bg-surface-container-lowest rounded-xl shadow-sm border border-[#A3B18A]/30 overflow-hidden card-hover">
+      <div class="p-8">
+        <div class="flex items-center gap-4 mb-8">
+          <div class="w-12 h-12 rounded-full bg-primary-container/15 flex items-center justify-center text-primary">
+            <span class="material-symbols-outlined">euro</span>
+          </div>
+          <div>
+            <h2 class="font-headline-md text-headline-md text-primary">Honoraires Conventionnés</h2>
+            <p class="font-body-md text-body-md text-on-surface-variant text-sm mt-0.5">Remboursement Sécurité Sociale</p>
+          </div>
+        </div>
+        <p class="font-body-md text-body-md text-on-surface-variant mb-6">
+          Le cabinet pratique le tiers-payant sur la part Sécurité Sociale et Mutuelle sous réserve de présentation de vos documents à jour.
+        </p>
+        <div class="overflow-x-auto rounded-lg border border-surface-variant">
+          <table class="w-full text-left border-collapse">
+            <thead>
+              <tr class="bg-surface-container font-label-md text-label-md text-on-surface">
+                <th class="py-4 px-6">Acte de Kinésithérapie</th>
+                <th class="py-4 px-6">Tarif Sécu</th>
+                <th class="py-4 px-6">Dépassement</th>
+              </tr>
+            </thead>
+            <tbody class="font-body-md text-body-md text-on-surface-variant divide-y divide-surface-variant">
+              <tr class="hover:bg-surface-container-low transition-colors">
+                <td class="py-4 px-6">Rééducation d'un membre</td>
+                <td class="py-4 px-6 font-semibold text-on-surface">16,13 €</td>
+                <td class="py-4 px-6">—</td>
+              </tr>
+              <tr class="hover:bg-surface-container-low transition-colors">
+                <td class="py-4 px-6">Rééducation de plusieurs membres</td>
+                <td class="py-4 px-6 font-semibold text-on-surface">20,43 €</td>
+                <td class="py-4 px-6">—</td>
+              </tr>
+              <tr class="hover:bg-surface-container-low transition-colors">
+                <td class="py-4 px-6">Bilan Kinésithérapique (1ère séance)</td>
+                <td class="py-4 px-6 font-semibold text-on-surface">23,01 €</td>
+                <td class="py-4 px-6">—</td>
+              </tr>
+              <tr class="hover:bg-surface-container-low transition-colors">
+                <td class="py-4 px-6">Indemnité de déplacement</td>
+                <td class="py-4 px-6 font-semibold text-on-surface">2,50 € – 4,00 €</td>
+                <td class="py-4 px-6">—</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- Actes hors nomenclature -->
+    <div class="reveal-right stagger-1 md:col-span-4 bg-surface-container-lowest rounded-xl shadow-sm border border-[#A3B18A]/30 p-8 flex flex-col card-hover">
+      <div class="flex items-center gap-4 mb-6">
+        <div class="w-12 h-12 rounded-full bg-secondary-container/30 flex items-center justify-center text-secondary">
+          <span class="material-symbols-outlined">spa</span>
+        </div>
+        <div>
+          <h2 class="font-headline-md text-headline-md text-primary">Hors Nomenclature</h2>
+          <p class="font-body-md text-body-md text-on-surface-variant text-sm">Non remboursé Sécu</p>
+        </div>
+      </div>
+      <p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">
+        Ces actes ne sont pas pris en charge par la Sécurité Sociale. Une facture vous sera remise pour votre mutuelle.
+      </p>
+      <ul class="space-y-4">
+        <li class="flex justify-between items-center border-b border-surface-variant pb-3">
+          <span class="font-body-md text-body-md text-on-surface">Massage Bien-être (30 min)</span>
+          <span class="font-label-md text-label-md text-primary bg-primary/10 px-3 py-1 rounded-full">35 €</span>
+        </li>
+        <li class="flex justify-between items-center border-b border-surface-variant pb-3">
+          <span class="font-body-md text-body-md text-on-surface">Ondes de Choc (séance seule)</span>
+          <span class="font-label-md text-label-md text-primary bg-primary/10 px-3 py-1 rounded-full">20 €</span>
+        </li>
+        <li class="flex justify-between items-center pb-3">
+          <span class="font-body-md text-body-md text-on-surface">Bilan Sportif Précis</span>
+          <span class="font-label-md text-label-md text-primary bg-primary/10 px-3 py-1 rounded-full">50 €</span>
+        </li>
+      </ul>
+    </div>
+
+    <!-- Préparer sa 1ère séance -->
+    <div class="reveal md:col-span-12 bg-surface-container-low rounded-xl shadow-sm p-8 md:p-12 mt-4">
+      <div class="max-w-4xl mx-auto flex flex-col md:flex-row gap-12 items-center">
+        <div class="w-full md:w-1/2 flex-shrink-0 relative rounded-lg overflow-hidden shadow-sm border border-outline-variant/30 group">
+          <div class="min-h-[260px] md:min-h-[360px] bg-cover bg-center transition-transform duration-700 group-hover:scale-105"
+            style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCHYvpiAi388om0ZiSpe50JCiPMe_IS7q7BG-HTQje9UiHnf9gH7L7za97vZUKAn5ExH_k6awq_bOFhPDAG-4RnjQyXL0BD-WNtwWRIg3XmH-dwmUuh4w3F26O2vRXKMmQddqXGkuUozlU0YZ9njIX-z722wSCwguKWtCeyIj2uk2bfWMPOAvzdlDPqna86vv7oKXeR88q78c7L1El-ntPUqDCglVGlSuqxelJ4viaDbKiUlhNEbKsdiw')">
+          </div>
+        </div>
+        <div class="w-full md:w-1/2">
+          <div class="flex items-center gap-4 mb-6">
+            <div class="w-10 h-10 rounded-full bg-tertiary-container/15 flex items-center justify-center text-tertiary">
+              <span class="material-symbols-outlined">assignment</span>
+            </div>
+            <h2 class="font-headline-md text-headline-md text-tertiary">Préparer votre Première Séance</h2>
+          </div>
+          <p class="font-body-lg text-body-lg text-on-surface-variant mb-8">
+            Pour assurer une prise en charge optimale dès votre premier rendez-vous, merci de vous munir des documents suivants :
+          </p>
+          <ul class="space-y-5">
+            <li class="flex items-start gap-4">
+              <span class="material-symbols-outlined text-[#A3B18A] mt-0.5 flex-shrink-0" style="font-variation-settings:'FILL' 1;">check_circle</span>
+              <div>
+                <strong class="font-label-md text-label-md text-on-surface block">Ordonnance médicale</strong>
+                <span class="font-body-md text-body-md text-on-surface-variant">Datant de moins de 3 mois, spécifiant la nature de la rééducation.</span>
+              </div>
+            </li>
+            <li class="flex items-start gap-4">
+              <span class="material-symbols-outlined text-[#A3B18A] mt-0.5 flex-shrink-0" style="font-variation-settings:'FILL' 1;">credit_card</span>
+              <div>
+                <strong class="font-label-md text-label-md text-on-surface block">Carte Vitale à jour</strong>
+                <span class="font-body-md text-body-md text-on-surface-variant">Indispensable pour la télétransmission et le tiers-payant.</span>
+              </div>
+            </li>
+            <li class="flex items-start gap-4">
+              <span class="material-symbols-outlined text-[#A3B18A] mt-0.5 flex-shrink-0" style="font-variation-settings:'FILL' 1;">health_and_safety</span>
+              <div>
+                <strong class="font-label-md text-label-md text-on-surface block">Attestation de Mutuelle</strong>
+                <span class="font-body-md text-body-md text-on-surface-variant">En cours de validité pour la prise en charge complémentaire.</span>
+              </div>
+            </li>
+            <li class="flex items-start gap-4">
+              <span class="material-symbols-outlined text-[#A3B18A] mt-0.5 flex-shrink-0" style="font-variation-settings:'FILL' 1;">medical_information</span>
+              <div>
+                <strong class="font-label-md text-label-md text-on-surface block">Examens d'imagerie</strong>
+                <span class="font-body-md text-body-md text-on-surface-variant">Radiographies, IRM, scanners récents liés à votre pathologie.</span>
+              </div>
+            </li>
+            <li class="flex items-start gap-4">
+              <span class="material-symbols-outlined text-[#A3B18A] mt-0.5 flex-shrink-0" style="font-variation-settings:'FILL' 1;">checkroom</span>
+              <div>
+                <strong class="font-label-md text-label-md text-on-surface block">Tenue confortable</strong>
+                <span class="font-body-md text-body-md text-on-surface-variant">Privilégiez des vêtements souples pour faciliter l'examen et les exercices.</span>
+              </div>
+            </li>
+          </ul>
+          <a href="contact.html" class="mt-8 inline-flex items-center gap-2 bg-[#588157] text-white font-label-md text-label-md px-7 py-3.5 rounded-full hover:opacity-90 transition-all btn-ripple shadow-sm">
+            Prendre rendez-vous <span class="material-symbols-outlined text-base">arrow_forward</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</main>
+
+<!-- Chat flottant -->
+<nav class="fixed bottom-6 right-6 z-50">
+  <button aria-label="Besoin d'aide ?" class="chat-btn bg-primary-container text-on-primary-container rounded-full w-14 h-14 shadow-lg flex items-center justify-center hover:scale-110 transition-transform duration-300 group relative">
+    <span class="material-symbols-outlined fill">chat</span>
+    <div class="absolute right-16 bg-surface-container text-on-surface px-4 py-2 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 whitespace-nowrap shadow-md pointer-events-none text-sm border border-outline-variant/30">
+      Besoin d'aide ?
+    </div>
+  </button>
+</nav>
+
+<!-- Footer -->
+<footer class="w-full rounded-t-xl bg-tertiary text-tertiary-fixed font-body-md text-body-md mt-section-gap">
+  <div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-gutter py-16 max-w-container-max mx-auto">
+    <div>
+      <a href="index.html" class="font-headline-md text-headline-md text-tertiary-fixed mb-3 block">Sérénité Kiné</a>
+      <p class="text-tertiary-fixed/80">Cabinet de kinésithérapie dédié à votre rééducation dans un cadre apaisant et moderne.</p>
+    </div>
+    <div>
+      <h3 class="font-label-md text-label-md text-tertiary-fixed-dim font-bold mb-4 uppercase tracking-wider text-xs">Services</h3>
+      <ul class="space-y-2">
+        <li><a class="text-tertiary-fixed/80 hover:text-on-tertiary-container transition-colors" href="services.html">Rééducation Orthopédique</a></li>
+        <li><a class="text-tertiary-fixed/80 hover:text-on-tertiary-container transition-colors" href="services.html">Kiné Respiratoire</a></li>
+        <li><a class="text-tertiary-fixed/80 hover:text-on-tertiary-container transition-colors" href="services.html">Massages Thérapeutiques</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3 class="font-label-md text-label-md text-tertiary-fixed-dim font-bold mb-4 uppercase tracking-wider text-xs">Navigation</h3>
+      <ul class="space-y-2">
+        <li><a class="text-tertiary-fixed/80 hover:text-on-tertiary-container transition-colors" href="#">Mentions Légales</a></li>
+        <li><a class="text-tertiary-fixed/80 hover:text-on-tertiary-container transition-colors" href="#">Politique de Confidentialité</a></li>
+        <li><a class="text-tertiary-fixed/80 hover:text-on-tertiary-container transition-colors" href="#">Accessibilité</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3 class="font-label-md text-label-md text-tertiary-fixed-dim font-bold mb-4 uppercase tracking-wider text-xs">Contact</h3>
+      <p class="text-tertiary-fixed/80 mb-2 flex items-center gap-2">
+        <span class="material-symbols-outlined text-sm">location_on</span>15 Av. de la Sérénité, Paris
+      </p>
+      <p class="text-tertiary-fixed/80 flex items-center gap-2">
+        <span class="material-symbols-outlined text-sm">phone</span>01 23 45 67 89
+      </p>
+    </div>
+  </div>
+  <div class="border-t border-tertiary-container px-gutter py-6 text-center text-tertiary-fixed/50 text-sm">
+    © 2024 Sérénité Kiné. Cabinet accessible PMR.
+  </div>
+</footer>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>
+
+

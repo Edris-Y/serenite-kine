@@ -1,0 +1,281 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Le Cabinet & L'Équipe - Sérénité Kiné</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="css/styles.css" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script src="js/tailwind.config.js"></script>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased">
+
+<div id="scroll-progress"></div>
+
+<!-- Header -->
+<header id="main-header" class="glass-header fixed top-0 w-full z-50 shadow-sm transition-all duration-300">
+  <div class="flex justify-between items-center px-gutter py-4 max-w-container-max mx-auto">
+    <a href="index.html" class="font-headline-md text-headline-md text-primary tracking-tight hover:opacity-80 transition-opacity">Sérénité Kiné</a>
+    <nav class="hidden md:flex items-center gap-8 font-body-md text-body-md">
+      <a class="text-on-surface-variant hover:text-primary transition-colors duration-300" href="index.html">Accueil</a>
+      <a class="text-on-surface-variant hover:text-primary transition-colors duration-300" href="services.html">Services</a>
+      <a class="nav-active" href="cabinet.html">Le Cabinet</a>
+      <a class="text-on-surface-variant hover:text-primary transition-colors duration-300" href="tarifs.html">Tarifs</a>
+      <a class="text-on-surface-variant hover:text-primary transition-colors duration-300" href="contact.html">Contact</a>
+    </nav>
+    <div class="flex items-center gap-3">
+      <a href="contact.html" class="hidden md:block bg-[#588157] text-white px-6 py-3 rounded-full font-label-md text-label-md hover:opacity-90 transition-all shadow-sm btn-ripple">
+        Prendre RDV
+      </a>
+      <button id="mobile-menu-btn" class="md:hidden text-primary p-2" aria-label="Menu">
+        <span class="material-symbols-outlined">menu</span>
+      </button>
+    </div>
+  </div>
+  <div id="mobile-menu" class="md:hidden bg-[#DAD7CD]/96 backdrop-blur-md px-gutter border-t border-outline-variant/20">
+    <nav class="flex flex-col gap-1 py-4">
+      <a href="index.html" class="text-on-surface-variant hover:text-primary py-3 px-2 rounded-lg hover:bg-surface-container transition-all">Accueil</a>
+      <a href="services.html" class="text-on-surface-variant hover:text-primary py-3 px-2 rounded-lg hover:bg-surface-container transition-all">Services</a>
+      <a href="cabinet.html" class="text-primary font-bold py-3 px-2 rounded-lg bg-primary-fixed/20">Le Cabinet</a>
+      <a href="tarifs.html" class="text-on-surface-variant hover:text-primary py-3 px-2 rounded-lg hover:bg-surface-container transition-all">Tarifs</a>
+      <a href="contact.html" class="text-on-surface-variant hover:text-primary py-3 px-2 rounded-lg hover:bg-surface-container transition-all">Contact</a>
+      <a href="contact.html" class="mt-2 bg-[#588157] text-white font-label-md text-label-md px-6 py-3 rounded-full hover:opacity-90 transition-all text-center btn-ripple">Prendre RDV</a>
+    </nav>
+  </div>
+</header>
+
+<main class="pt-[80px]">
+
+  <!-- Hero Section -->
+  <section class="py-section-gap px-gutter max-w-container-max mx-auto">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+      <div class="reveal-left">
+        <span class="inline-block bg-secondary-container text-on-secondary-container text-sm font-semibold px-4 py-1.5 rounded-full mb-6 tracking-wide">
+          Notre espace
+        </span>
+        <h1 class="font-display-lg text-display-lg text-on-background mb-6">
+          Un lieu pensé pour votre <span class="text-[#588157]">rétablissement</span>.
+        </h1>
+        <p class="font-body-lg text-body-lg text-on-surface-variant mb-8">
+          Découvrez un espace de soins lumineux et apaisant, conçu pour favoriser votre rééducation dans les meilleures conditions. Notre équipe de professionnels vous accompagne avec bienveillance.
+        </p>
+        <div class="flex flex-wrap gap-4">
+          <a href="contact.html" class="bg-[#588157] text-white font-label-md text-label-md px-7 py-3.5 rounded-full hover:opacity-90 transition-all btn-ripple shadow-sm">
+            Prendre RDV
+          </a>
+          <a href="services.html" class="border-2 border-primary text-primary font-label-md text-label-md px-7 py-3.5 rounded-full hover:bg-primary/10 transition-all">
+            Nos services
+          </a>
+        </div>
+      </div>
+      <div class="reveal-right relative rounded-2xl overflow-hidden aspect-[4/3] shadow-sm group">
+        <img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+          src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJL-DdRcK5x--ZR2cpF7Xd6wEzICm7hdMR94qZHwQJqF98_EvesEHZSlfz0LlsjWXT7GONviQsosvsWEeSA4OCfHGhTkHo5mIweSGMVaXlHzJvggMDil64c2UCrWtUq4YugINrZaM7MSpNwjvRROWc5E-HaeIoRFW12Sc8eD7uO59ecSsK5ljDEOaxo0Buk4WuQLeRFHfs6wMUGyl6fM5shJXTnFXth7DrqJLWsPLT8kvVsI5OrTdCUA"/>
+      </div>
+    </div>
+  </section>
+
+  <!-- Valeurs du cabinet -->
+  <section class="px-gutter max-w-container-max mx-auto mb-section-gap">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="reveal stagger-1 flex gap-4 p-6 bg-surface-container-lowest rounded-xl border border-surface-variant card-hover">
+        <div class="w-12 h-12 rounded-full bg-primary-container/15 flex-shrink-0 flex items-center justify-center">
+          <span class="material-symbols-outlined text-primary">verified</span>
+        </div>
+        <div>
+          <h3 class="font-headline-md text-headline-md text-on-surface mb-2 text-lg">Expertise certifiée</h3>
+          <p class="font-body-md text-body-md text-on-surface-variant text-sm">Tous nos praticiens sont diplômés d'État et en formation continue permanente.</p>
+        </div>
+      </div>
+      <div class="reveal stagger-2 flex gap-4 p-6 bg-surface-container-lowest rounded-xl border border-surface-variant card-hover">
+        <div class="w-12 h-12 rounded-full bg-primary-container/15 flex-shrink-0 flex items-center justify-center">
+          <span class="material-symbols-outlined text-primary">favorite</span>
+        </div>
+        <div>
+          <h3 class="font-headline-md text-headline-md text-on-surface mb-2 text-lg">Bienveillance</h3>
+          <p class="font-body-md text-body-md text-on-surface-variant text-sm">Une approche centrée sur le patient, dans le respect et l'écoute.</p>
+        </div>
+      </div>
+      <div class="reveal stagger-3 flex gap-4 p-6 bg-surface-container-lowest rounded-xl border border-surface-variant card-hover">
+        <div class="w-12 h-12 rounded-full bg-primary-container/15 flex-shrink-0 flex items-center justify-center">
+          <span class="material-symbols-outlined text-primary">accessible</span>
+        </div>
+        <div>
+          <h3 class="font-headline-md text-headline-md text-on-surface mb-2 text-lg">Accessibilité PMR</h3>
+          <p class="font-body-md text-body-md text-on-surface-variant text-sm">Cabinet entièrement accessible aux personnes à mobilité réduite.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Notre Équipe -->
+  <section class="bg-[#DAD7CD] py-section-gap px-gutter">
+    <div class="max-w-container-max mx-auto">
+      <div class="text-center mb-16 reveal">
+        <h2 class="font-headline-lg text-headline-lg text-on-background mb-4">Notre Équipe</h2>
+        <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">Des praticiens passionnés et spécialisés pour un suivi sur mesure.</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+        <!-- Praticien 1 -->
+        <div class="reveal stagger-1 bg-surface-container-lowest rounded-xl p-8 shadow-sm card-hover group">
+          <div class="w-32 h-32 rounded-full overflow-hidden mx-auto mb-6 border-4 border-surface-container ring-2 ring-primary/10 group-hover:ring-primary/30 transition-all">
+            <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuDI230fcu9MJb8XW_0bhnVRUC5fF0Gu5BcJ4bkR7h6zx0bxeE6C6PpRIR0OHuiwrvX7qQxk4FurJstow4Ys9lFNc4Q9HzFtKb07Wln6Gaee-3uc6KhHJ0jOy5oO3zF7d6KAzXfFh51AFKwejdwoqvSuwbxg5LKhRuFYP6bq_fuWkPOcejvQ1uL_vsMOj8D_kPjAGU3Yb_FQoO5aYcOpwwcJ38ervFstepWXT6JVJfgxuDL4X8ZZjPYKjg"/>
+          </div>
+          <h3 class="font-headline-md text-headline-md text-center text-primary mb-1">Dr. Sophie Laurent</h3>
+          <p class="font-label-md text-label-md text-center text-[#588157] mb-5 uppercase tracking-wider">Masseur-Kinésithérapeute D.E.</p>
+          <div class="space-y-3 font-body-md text-body-md text-on-surface-variant">
+            <div class="flex items-start gap-2">
+              <span class="material-symbols-outlined text-[#A3B18A] flex-shrink-0">school</span>
+              <span>Diplôme d'État de l'IFMK Paris</span>
+            </div>
+            <div class="flex items-start gap-2">
+              <span class="material-symbols-outlined text-[#A3B18A] flex-shrink-0">psychiatry</span>
+              <span>Rééducation post-opératoire, Kiné du sport</span>
+            </div>
+          </div>
+          <a href="contact.html" class="mt-6 block text-center text-sm font-label-md text-label-md text-primary border border-primary/30 rounded-full py-2 hover:bg-primary hover:text-white transition-all">
+            Prendre RDV
+          </a>
+        </div>
+
+        <!-- Praticien 2 -->
+        <div class="reveal stagger-2 bg-surface-container-lowest rounded-xl p-8 shadow-sm card-hover group">
+          <div class="w-32 h-32 rounded-full overflow-hidden mx-auto mb-6 border-4 border-surface-container ring-2 ring-primary/10 group-hover:ring-primary/30 transition-all">
+            <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuD56PEeHla8v_ePef3CSKBnwQvi-nGk2V9bqT-98hkofVukW1pNYxcmL0DRTuJcYZ-b-nF7KT2zBNbqlzs9G06O3Z5OnxsFuLXAnLI0mvDK4Oto5WFv5swU8DW4mj54HcEJ0HtZiuACnV2JE_lsp73aYBhma9ijJBB763aMHk6BRG_Le31HifLuXp78tXD_SFFvnvIKUSEC15Q_7VjNxtfKmhrI9vWUfED0Hg487qTyDYCvssbmSRpLZg"/>
+          </div>
+          <h3 class="font-headline-md text-headline-md text-center text-primary mb-1">Marc Dubois</h3>
+          <p class="font-label-md text-label-md text-center text-[#588157] mb-5 uppercase tracking-wider">Masseur-Kinésithérapeute D.E.</p>
+          <div class="space-y-3 font-body-md text-body-md text-on-surface-variant">
+            <div class="flex items-start gap-2">
+              <span class="material-symbols-outlined text-[#A3B18A] flex-shrink-0">school</span>
+              <span>Diplôme d'État de l'IFMK Lyon</span>
+            </div>
+            <div class="flex items-start gap-2">
+              <span class="material-symbols-outlined text-[#A3B18A] flex-shrink-0">elderly</span>
+              <span>Gériatrie, Rhumatologie, Thérapie manuelle</span>
+            </div>
+          </div>
+          <a href="contact.html" class="mt-6 block text-center text-sm font-label-md text-label-md text-primary border border-primary/30 rounded-full py-2 hover:bg-primary hover:text-white transition-all">
+            Prendre RDV
+          </a>
+        </div>
+
+        <!-- Praticien 3 -->
+        <div class="reveal stagger-3 bg-surface-container-lowest rounded-xl p-8 shadow-sm card-hover group">
+          <div class="w-32 h-32 rounded-full overflow-hidden mx-auto mb-6 border-4 border-surface-container ring-2 ring-primary/10 group-hover:ring-primary/30 transition-all">
+            <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuDUmeyNXJLIh6GPWqvqBbLEp72QcuLFg_xGsFw8ECFBYE_dAfPOSVlMin6WZv-IrGe8XRgZ92DcdcejITQyoF9G_AOqSvUWM7xuPCUNx1tZnoW54RKXgSrqRv9bSqyP72WPuTu4Tyy625tq8c1GVn0vIR4jYdiqeFUbp-7mMbnsPsoGhdzIb652CJ7dyNqMHl4-4dcSJjdOjeKsIJj1sxQmM1VtnLlbyCu5IpWVl37FmB1sE0bapKxmOw"/>
+          </div>
+          <h3 class="font-headline-md text-headline-md text-center text-primary mb-1">Léa Martin</h3>
+          <p class="font-label-md text-label-md text-center text-[#588157] mb-5 uppercase tracking-wider">Ostéopathe D.O.</p>
+          <div class="space-y-3 font-body-md text-body-md text-on-surface-variant">
+            <div class="flex items-start gap-2">
+              <span class="material-symbols-outlined text-[#A3B18A] flex-shrink-0">school</span>
+              <span>Diplôme d'Ostéopathie (ESO)</span>
+            </div>
+            <div class="flex items-start gap-2">
+              <span class="material-symbols-outlined text-[#A3B18A] flex-shrink-0">child_care</span>
+              <span>Pédiatrie, Périnatalité, Troubles posturaux</span>
+            </div>
+          </div>
+          <a href="contact.html" class="mt-6 block text-center text-sm font-label-md text-label-md text-primary border border-primary/30 rounded-full py-2 hover:bg-primary hover:text-white transition-all">
+            Prendre RDV
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Galerie -->
+  <section class="py-section-gap px-gutter max-w-container-max mx-auto">
+    <div class="text-center mb-12 reveal">
+      <h2 class="font-headline-lg text-headline-lg text-on-background mb-4">Galerie du Cabinet</h2>
+      <p class="font-body-lg text-body-lg text-on-surface-variant">Explorez nos espaces de soins individuels et notre plateau technique.</p>
+    </div>
+    <!-- Bento Grid galerie -->
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-4 auto-rows-[250px]">
+      <div class="reveal-left stagger-1 md:col-span-2 md:row-span-2 rounded-2xl overflow-hidden relative group">
+        <img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+          src="https://lh3.googleusercontent.com/aida-public/AB6AXuDNIxtpfNA6AtUCz2bxggvs05zIJRztdvv-21XCROAlf7aUPsnQkeHvh2rLD9Bbe4B8uqdrj_4ZQ5J2DX2a_03ekHz_fCaRkpQ9SZfgc3CcHSyVTw3m3chwWveoxE-_7cNwXowaB7JbHhdciF9Z0HdpYFWoEI0eiEoAk7xTuwKa_b4x-KKPf0sDktCMFlO4RXKIwJ9PIjmG1yyqQU9aS9cfD7bhBTdmhTGzrsmZ-l4ev5iCKvlDxQVcyA"/>
+        <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+        <div class="absolute bottom-4 left-4 text-white opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+          <span class="font-label-md text-label-md">Plateau technique</span>
+        </div>
+      </div>
+      <div class="reveal stagger-2 rounded-2xl overflow-hidden relative group">
+        <img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+          src="https://lh3.googleusercontent.com/aida-public/AB6AXuARy6qVgLGyOlI_KoKMLp_dCayeaV3U0zKN911b-gHaFmcd4IscA3i3NTQu3Kc8OedzlHzq6XKoZZ41v5nfTg3TRPTAvh84PYOBwueansLnmEalZGvZoayylpt-ZTjAxBEYD-P_rEMetMJwL8Dd7H_4eeA66eJakKhBJOAXMLGPAELj4stirBH0XdZ-WhJZ6uttvEVROIbylGpngCMDYPuWU1hUJeJ6OSOirUbQ0kg9OIjpAZkb1q7DQg"/>
+        <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+        <div class="absolute bottom-4 left-4 text-white opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+          <span class="font-label-md text-label-md">Salle de soin</span>
+        </div>
+      </div>
+      <div class="reveal stagger-3 rounded-2xl overflow-hidden relative group">
+        <img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+          src="https://lh3.googleusercontent.com/aida-public/AB6AXuBaWGAG9Hb4nTpqr8ICCEKnNTvd4MgTSjxLT4_WQcEHbjBXR7httTssJ-s6-hT--DohMp0jcAOcAnOIrhSnWpyfDOdWMCDXHk9DHe8uAiH7Vz_Jn3Bui6EjxXOauMvj9W2vLLbYA3SxxXLf3AtHJ23VzBGGQh7mlfS4bNkAjI-h9i5E9kA0KKy8SmWaTpMmrBRNZEgtQLVUNDiN1YaOBWly58Exm1Fl3JEHDwQdg-_fXk22fJ5UHGGIzA"/>
+        <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+        <div class="absolute bottom-4 left-4 text-white opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+          <span class="font-label-md text-label-md">Matériel</span>
+        </div>
+      </div>
+      <div class="reveal-right stagger-2 md:col-span-2 rounded-2xl overflow-hidden relative group">
+        <img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+          src="https://lh3.googleusercontent.com/aida-public/AB6AXuA84BT1HPQFfZqBv5aJUh4ip46phc11Rep1ucFZ-0FdO9w9KJXIclXHxiNTwUY6wMIl6-xoRU-2T13ZUAJpSybO4MRUPZxN4JRFp7YULAQqlwpd2_fl4PK04VJVZE6zTkkbogpgnCao9hYCQuWNG_C34N_4jz2YX5CJy-dDioZ80vUJg79wPb4I2ZVYWSOkGpBVwLYrGqKj5-p9PaswGwiR7BSxLxu2ySeZu_mQdrbRZWFUWKgoFVN8YA"/>
+        <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+        <div class="absolute bottom-4 left-4 text-white opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+          <span class="font-label-md text-label-md">Accueil</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- Footer -->
+<footer class="bg-tertiary w-full rounded-t-xl mt-section-gap">
+  <div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-gutter py-16 max-w-container-max mx-auto">
+    <div class="flex flex-col gap-3">
+      <a href="index.html" class="font-headline-md text-headline-md text-tertiary-fixed">Sérénité Kiné</a>
+      <p class="font-body-md text-body-md text-tertiary-fixed/80">Votre partenaire santé pour une récupération optimale dans un cadre apaisant.</p>
+    </div>
+    <div class="flex flex-col gap-3">
+      <span class="font-label-md text-label-md text-tertiary-fixed font-bold">Liens Rapides</span>
+      <a class="font-body-md text-body-md text-tertiary-fixed/80 hover:text-on-tertiary-container transition-colors" href="index.html">Accueil</a>
+      <a class="font-body-md text-body-md text-tertiary-fixed/80 hover:text-on-tertiary-container transition-colors" href="services.html">Services</a>
+      <a class="font-body-md text-body-md text-tertiary-fixed/80 hover:text-on-tertiary-container transition-colors" href="tarifs.html">Tarifs</a>
+      <a class="font-body-md text-body-md text-tertiary-fixed/80 hover:text-on-tertiary-container transition-colors" href="#">Accessibilité</a>
+    </div>
+    <div class="flex flex-col gap-3">
+      <span class="font-label-md text-label-md text-tertiary-fixed font-bold">Contact</span>
+      <p class="font-body-md text-body-md text-tertiary-fixed/80">15 Av. de la Sérénité<br/>75015 Paris</p>
+      <p class="font-body-md text-body-md text-tertiary-fixed/80">01 23 45 67 89</p>
+    </div>
+    <div class="flex flex-col justify-end">
+      <p class="font-body-md text-body-md text-tertiary-fixed-dim font-bold">© 2024 Sérénité Kiné. Cabinet accessible PMR.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Chat flottant -->
+<div class="fixed bottom-6 right-6 z-50">
+  <button aria-label="Besoin d'aide ?" class="chat-btn bg-primary text-on-primary rounded-full w-14 h-14 flex items-center justify-center shadow-lg hover:scale-110 transition-transform duration-300 group relative">
+    <span class="material-symbols-outlined fill">chat</span>
+    <div class="absolute right-16 bg-surface-container text-on-surface px-4 py-2 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 whitespace-nowrap shadow-md pointer-events-none text-sm border border-outline-variant/30">
+      Besoin d'aide ?
+    </div>
+  </button>
+</div>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>
+
+

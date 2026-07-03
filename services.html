@@ -1,0 +1,272 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Spécialités & Plateau Technique - Sérénité Kiné</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="css/styles.css" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script src="js/tailwind.config.js"></script>
+</head>
+<body class="antialiased min-h-screen flex flex-col font-body-md text-body-md overflow-x-hidden bg-background text-on-background">
+
+<div id="scroll-progress"></div>
+
+<!-- Header -->
+<header id="main-header" class="glass-header fixed top-0 w-full z-50 shadow-sm transition-all duration-300">
+  <div class="flex justify-between items-center px-gutter py-4 max-w-container-max mx-auto">
+    <a class="font-headline-md text-headline-md text-primary tracking-tight hover:opacity-80 transition-opacity" href="index.html">Sérénité Kiné</a>
+    <nav class="hidden md:flex items-center gap-8 font-body-md text-body-md">
+      <a class="text-on-surface-variant hover:text-primary transition-colors duration-300" href="index.html">Accueil</a>
+      <a class="nav-active" href="services.html">Services</a>
+      <a class="text-on-surface-variant hover:text-primary transition-colors duration-300" href="cabinet.html">Le Cabinet</a>
+      <a class="text-on-surface-variant hover:text-primary transition-colors duration-300" href="tarifs.html">Tarifs</a>
+      <a class="text-on-surface-variant hover:text-primary transition-colors duration-300" href="contact.html">Contact</a>
+    </nav>
+    <div class="flex items-center gap-3">
+      <a href="contact.html" class="hidden md:block bg-primary text-on-primary font-label-md text-label-md px-6 py-3 rounded-full hover:bg-primary/90 transition-all btn-ripple shadow-sm">
+        Prendre RDV
+      </a>
+      <button id="mobile-menu-btn" class="md:hidden text-primary p-2" aria-label="Menu">
+        <span class="material-symbols-outlined">menu</span>
+      </button>
+    </div>
+  </div>
+  <div id="mobile-menu" class="md:hidden bg-[#DAD7CD]/96 backdrop-blur-md px-gutter border-t border-outline-variant/20">
+    <nav class="flex flex-col gap-1 py-4">
+      <a href="index.html" class="text-on-surface-variant hover:text-primary py-3 px-2 rounded-lg hover:bg-surface-container transition-all">Accueil</a>
+      <a href="services.html" class="text-primary font-bold py-3 px-2 rounded-lg bg-primary-fixed/20">Services</a>
+      <a href="cabinet.html" class="text-on-surface-variant hover:text-primary py-3 px-2 rounded-lg hover:bg-surface-container transition-all">Le Cabinet</a>
+      <a href="tarifs.html" class="text-on-surface-variant hover:text-primary py-3 px-2 rounded-lg hover:bg-surface-container transition-all">Tarifs</a>
+      <a href="contact.html" class="text-on-surface-variant hover:text-primary py-3 px-2 rounded-lg hover:bg-surface-container transition-all">Contact</a>
+      <a href="contact.html" class="mt-2 bg-[#588157] text-white font-label-md text-label-md px-6 py-3 rounded-full hover:opacity-90 transition-all text-center btn-ripple">Prendre RDV</a>
+    </nav>
+  </div>
+</header>
+
+<main class="flex-grow pt-[100px] md:pt-[120px]">
+
+  <!-- Hero -->
+  <section class="px-margin-mobile md:px-gutter py-12 md:py-24 max-w-container-max mx-auto">
+    <div class="max-w-3xl mx-auto text-center mb-16 md:mb-24">
+      <span class="reveal inline-block bg-secondary-container text-on-secondary-container text-sm font-semibold px-4 py-1.5 rounded-full mb-6 tracking-wide">
+        Nos spécialités
+      </span>
+      <h1 class="reveal font-display-lg text-display-lg text-primary mb-6">Expertise &<br/><span class="text-secondary">Accompagnement</span></h1>
+      <p class="reveal font-body-lg text-body-lg text-on-surface-variant">
+        Notre équipe déploie des approches thérapeutiques ciblées, soutenues par un plateau technique de pointe, pour vous guider sereinement vers la récupération.
+      </p>
+    </div>
+
+    <!-- Bento Grid Spécialités -->
+    <div class="grid grid-cols-1 md:grid-cols-12 gap-base md:gap-gutter auto-rows-[minmax(280px,auto)]">
+
+      <!-- Rééducation fonctionnelle (Large) -->
+      <div class="reveal-left md:col-span-8 bg-surface-container rounded-xl p-8 relative overflow-hidden group tonal-elevation card-hover">
+        <div class="absolute inset-0 bg-gradient-to-br from-transparent to-[#A3B18A]/10 pointer-events-none"></div>
+        <div class="absolute top-4 right-4 w-40 h-40 bg-primary/5 rounded-full blur-2xl orb-1 pointer-events-none"></div>
+        <div class="relative z-10 flex flex-col h-full justify-between">
+          <div class="mb-6">
+            <div class="w-14 h-14 rounded-full bg-[#A3B18A]/20 flex items-center justify-center mb-6">
+              <span class="material-symbols-outlined text-primary-container text-3xl" style="font-variation-settings:'FILL' 1;">accessibility_new</span>
+            </div>
+            <h2 class="font-headline-md text-headline-md text-primary mb-4">Rééducation Fonctionnelle</h2>
+            <p class="font-body-md text-body-md text-on-surface-variant max-w-md">
+              Restauration de la mobilité et de la force après un traumatisme, une intervention chirurgicale ou pour des affections chroniques. Une approche globale et progressive.
+            </p>
+          </div>
+          <div class="mt-auto pt-8">
+            <div class="h-48 rounded-lg overflow-hidden">
+              <img alt="Rééducation" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCyNOEKDAoydXvDKg1hbtgm9OEk7dE4aLR98yk8elKeFq5aN5LfMrRFvwfVTrvSLAmuExeSYiFhXNnfYbzEUtqgspB-nGjTo-p3rkZ3HcJZxzT6avuoyrG_o1t2k3zvxTE9_fM0V7BWX0po99LWYxHZyfBsYT6S8GxhUewBK0aiWOzRdbHh5dmGkAYtDn_VQ8cpDY3em9lajfAQULYRJuPFhtcB1MbShZ7UagjnEBF-c3-g1Fn-ylj1yQ"/>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Kiné du Sport (Medium) -->
+      <div class="reveal-right stagger-1 md:col-span-4 bg-[#A3B18A]/10 rounded-xl p-8 flex flex-col justify-between tonal-elevation border border-[#A3B18A]/20 hover:border-[#A3B18A]/50 transition-colors card-hover">
+        <div>
+          <div class="w-12 h-12 rounded-full bg-surface mb-6 flex items-center justify-center shadow-sm">
+            <span class="material-symbols-outlined text-secondary text-2xl">sports_gymnastics</span>
+          </div>
+          <h3 class="font-headline-md text-headline-md text-primary mb-3">Kinésithérapie du Sport</h3>
+          <p class="font-body-md text-body-md text-on-surface-variant">
+            Prévention, traitement des blessures sportives et optimisation de la reprise de l'entraînement. Protocoles adaptés à chaque discipline.
+          </p>
+        </div>
+        <a class="inline-flex items-center gap-2 mt-8 text-primary font-label-md text-label-md hover:gap-3 transition-all" href="contact.html">
+          Prendre RDV <span class="material-symbols-outlined text-sm">arrow_forward</span>
+        </a>
+      </div>
+
+      <!-- Thérapie Manuelle (Medium) -->
+      <div class="reveal stagger-2 md:col-span-5 bg-white rounded-xl p-8 flex flex-col justify-between tonal-elevation border border-outline-variant card-hover">
+        <div>
+          <div class="flex items-center gap-4 mb-6">
+            <span class="material-symbols-outlined text-secondary-fixed-dim text-3xl" style="font-variation-settings:'FILL' 1;">front_hand</span>
+            <h3 class="font-headline-md text-headline-md text-primary">Thérapie Manuelle</h3>
+          </div>
+          <p class="font-body-md text-body-md text-on-surface-variant">
+            Techniques spécifiques (mobilisations, manipulations douces) visant à soulager les douleurs neuro-musculo-squelettiques et restaurer la biomécanique articulaire.
+          </p>
+        </div>
+        <a class="inline-flex items-center gap-2 mt-6 text-primary font-label-md text-label-md hover:gap-3 transition-all" href="contact.html">
+          Prendre RDV <span class="material-symbols-outlined text-sm">arrow_forward</span>
+        </a>
+      </div>
+
+      <!-- Respiratoire & Pédiatrique (Large) -->
+      <div class="reveal-right stagger-2 md:col-span-7 bg-[#DAD7CD]/30 rounded-xl p-8 flex flex-col md:flex-row gap-8 items-center tonal-elevation card-hover">
+        <div class="flex-1">
+          <div class="w-12 h-12 rounded-full bg-primary/10 mb-6 flex items-center justify-center">
+            <span class="material-symbols-outlined text-primary text-2xl">air</span>
+          </div>
+          <h3 class="font-headline-md text-headline-md text-primary mb-3">Kiné Respiratoire & Pédiatrique</h3>
+          <p class="font-body-md text-body-md text-on-surface-variant">
+            Désencombrement bronchique pour les nourrissons (bronchiolite) et les adultes. Accompagnement bienveillant et sécurisant pour les plus petits.
+          </p>
+        </div>
+        <div class="w-full md:w-1/2 h-48 rounded-lg overflow-hidden group">
+          <div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-700"
+            style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBrIJA-ENjHeggs14jFsgtZ-6OG51rwrsgldsisJTAEb8uX3wFwH76GfcRmjo-kdbHUVaL3SXKkVa5QQ97kIVgTubWAkYgg1rHY5ryZl7JDzQvSRNrRXBx49vZLaotYvxV6U6BrKAoWam9dZcqo1ekYkiKsWax_7TVc3-0FIXkHIHriRqPtvRb18Uxiz3o28mZ7K7JAXUMC7coMovJReNfBdDYfwFNCASMUJn_UuV7KMKpe--Nojz9cqA')">
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Transition visuelle -->
+  <div class="w-full h-24 bg-gradient-to-b from-transparent to-[#DAD7CD]/40"></div>
+
+  <!-- Plateau Technique -->
+  <section class="bg-[#DAD7CD]/40 py-section-gap px-margin-mobile md:px-gutter relative overflow-hidden">
+    <div class="absolute top-0 right-0 w-96 h-96 bg-[#A3B18A]/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2 orb-1 pointer-events-none"></div>
+    <div class="absolute bottom-0 left-0 w-64 h-64 bg-primary/5 rounded-full blur-3xl translate-y-1/2 -translate-x-1/2 orb-2 pointer-events-none"></div>
+
+    <div class="max-w-container-max mx-auto relative z-10">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-8">
+        <div class="max-w-2xl reveal-left">
+          <h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-4">Plateau Technique</h2>
+          <p class="font-body-lg text-body-lg text-on-surface-variant">
+            Un espace de 150m² baigné de lumière naturelle, équipé de matériel de dernière génération pour optimiser chaque phase de votre rééducation.
+          </p>
+        </div>
+        <a href="cabinet.html" class="reveal flex-shrink-0 bg-transparent border-2 border-primary text-primary font-label-md text-label-md px-6 py-3 rounded-full hover:bg-primary hover:text-on-primary transition-all shadow-sm btn-ripple">
+          Visiter le cabinet
+        </a>
+      </div>
+
+      <!-- Galerie équipements -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+        <div class="reveal stagger-1 group flex flex-col card-hover">
+          <div class="h-64 rounded-2xl overflow-hidden mb-6 tonal-elevation bg-surface-container relative">
+            <img alt="Ondes de choc" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuAx2g6o43M2jWbdZ5NEMfhkbsKbNJnDxKZoX3DqnmgVRr5bbF36RusKPl-C-ke1J_pg6RPcxAf8xVfUqea86NyIFDnpB673her_ga94KkmjURvcDZ5BWYx_xm_Oe7EzmwvrCZITDgATAEdeVh1dtwiC3XfhUoBQhaGhjxn9Fr9uU2gS7EGqS_lqEtNqLBXbzfEFT2ch4N2iFzQGgDMaGblr1SKM6SBKK1M8ij-h22W7wx2O0IUxxEMPjA"/>
+            <div class="absolute bottom-4 left-4 bg-white/85 backdrop-blur-sm px-3 py-1.5 rounded-full text-xs font-bold text-primary flex items-center gap-2">
+              <span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span> Actif
+            </div>
+          </div>
+          <h3 class="font-headline-md text-headline-md text-primary mb-2 text-xl">Ondes de Choc Radiales</h3>
+          <p class="font-body-md text-body-md text-on-surface-variant text-sm">
+            Traitement non-invasif ultra-efficace pour les tendinopathies chroniques, épines calcanéennes et calcifications. Stimule la régénération tissulaire.
+          </p>
+        </div>
+
+        <div class="reveal stagger-2 group flex flex-col md:translate-y-12 card-hover">
+          <div class="h-80 rounded-2xl overflow-hidden mb-6 tonal-elevation bg-surface-container relative">
+            <img alt="Espace Renforcement" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLtTZad2PnxAvWMaLM1I6et78Z9ZwA1rGHrum01IiKIldy4eLjGSmKAsUDrdzlb4c3A0uNWoYNcGzdqyRwK8Q5pA8xianIXfEI-474L6helZrHFJ9MxFo3u46m_9ZlFAzpShEVo9mwkMvlLRoh9ViicL0H0ZgyUoeIQ7j7cRBEWrXMvTp9l8NInlh0eTvEIWf7tVW9b4LMKicPkFgPEz2LzJ0c-VeSMYLSTvFt6MQOPTVxBDll_LkM7w"/>
+          </div>
+          <h3 class="font-headline-md text-headline-md text-primary mb-2 text-xl">Espace Renforcement</h3>
+          <p class="font-body-md text-body-md text-on-surface-variant text-sm">
+            Machines à résistance pneumatique, presse à cuisse, vélos ergonomiques et petit matériel (kettlebells, TRX) pour une réathlétisation sécurisée.
+          </p>
+        </div>
+
+        <div class="reveal stagger-3 group flex flex-col card-hover">
+          <div class="h-64 rounded-2xl overflow-hidden mb-6 tonal-elevation bg-surface-container relative">
+            <img alt="Pressothérapie" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0snXlsXSDmKkyLN8fMkpvau2mo8wuVOu-0eJ_rrghjv6mrTrv1tVDRgFCRZ10IhY1s43gmFoL833AdUFKzINJthDcoK8UN_pszzKnylEjpHiU-hGdad7KOWJv0F6CQQPjyC2tVWx6C8CqwWEf553A1vztI5FLglVbpytJa8Ku8xd_ukfIoyhosTzBeRCIfWXerJYVpjPyoC6flQ2ua5dNQ8wmrx107nL990Gmf2sAK8cj46CS-cFN8A"/>
+          </div>
+          <h3 class="font-headline-md text-headline-md text-primary mb-2 text-xl">Pressothérapie</h3>
+          <p class="font-body-md text-body-md text-on-surface-variant text-sm">
+            Bottes de compression séquentielle pour favoriser le retour veineux, réduire les œdèmes et accélérer la récupération après l'effort.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="px-margin-mobile md:px-gutter max-w-container-max mx-auto py-section-gap">
+    <div class="reveal-scale bg-secondary-container rounded-2xl p-10 md:p-14 flex flex-col md:flex-row items-center justify-between gap-8">
+      <div>
+        <h2 class="font-headline-lg text-headline-lg text-on-secondary-container mb-3">Une question sur nos services ?</h2>
+        <p class="font-body-lg text-body-lg text-on-secondary-container/80">Notre équipe répond à toutes vos questions par téléphone ou via le formulaire de contact.</p>
+      </div>
+      <div class="flex-shrink-0 flex gap-4 flex-wrap">
+        <a href="contact.html" class="bg-primary text-on-primary font-label-md text-label-md px-7 py-3.5 rounded-full hover:bg-primary/90 transition-all btn-ripple shadow-sm">
+          Nous contacter
+        </a>
+        <a href="tarifs.html" class="border-2 border-primary text-primary font-label-md text-label-md px-7 py-3.5 rounded-full hover:bg-primary/10 transition-all">
+          Voir les tarifs
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- Footer -->
+<footer class="bg-tertiary w-full rounded-t-xl mt-auto">
+  <div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-gutter py-16 max-w-container-max mx-auto">
+    <div class="flex flex-col gap-3">
+      <a href="index.html" class="font-headline-md text-headline-md text-tertiary-fixed">Sérénité Kiné</a>
+      <p class="font-body-md text-body-md text-tertiary-fixed/80 text-sm">Un espace de rééducation moderne axé sur le bien-être, le mouvement et la récupération durable.</p>
+    </div>
+    <div class="flex flex-col gap-3">
+      <span class="font-label-md text-label-md text-tertiary-fixed uppercase tracking-wider text-xs">Navigation</span>
+      <a class="font-body-md text-body-md text-tertiary-fixed/80 hover:text-on-tertiary-container transition-colors text-sm" href="index.html">Accueil</a>
+      <a class="font-body-md text-body-md text-tertiary-fixed/80 hover:text-on-tertiary-container transition-colors text-sm" href="cabinet.html">Le Cabinet</a>
+      <a class="font-body-md text-body-md text-tertiary-fixed/80 hover:text-on-tertiary-container transition-colors text-sm" href="tarifs.html">Tarifs</a>
+    </div>
+    <div class="flex flex-col gap-3">
+      <span class="font-label-md text-label-md text-tertiary-fixed uppercase tracking-wider text-xs">Légal</span>
+      <a class="font-body-md text-body-md text-tertiary-fixed/80 hover:text-on-tertiary-container transition-colors text-sm" href="#">Mentions Légales</a>
+      <a class="font-body-md text-body-md text-tertiary-fixed/80 hover:text-on-tertiary-container transition-colors text-sm" href="#">Politique de Confidentialité</a>
+    </div>
+    <div class="flex flex-col gap-3">
+      <span class="font-label-md text-label-md text-tertiary-fixed uppercase tracking-wider text-xs">Contact</span>
+      <p class="font-body-md text-body-md text-tertiary-fixed/80 text-sm flex items-center gap-2">
+        <span class="material-symbols-outlined text-sm">location_on</span>15 Av. de la Sérénité, 75015 Paris
+      </p>
+    </div>
+  </div>
+  <div class="border-t border-tertiary-fixed/10 px-gutter py-5">
+    <div class="max-w-container-max mx-auto text-center text-tertiary-fixed/50 text-xs">© 2024 Sérénité Kiné. Cabinet accessible PMR.</div>
+  </div>
+</footer>
+
+<!-- Chat flottant -->
+<div class="fixed bottom-6 right-6 z-50">
+  <button aria-label="Besoin d'aide ?" class="chat-btn bg-primary-container text-on-primary-container rounded-full w-14 h-14 shadow-lg flex items-center justify-center hover:scale-110 transition-transform duration-300 group relative">
+    <span class="material-symbols-outlined fill">chat</span>
+    <div class="absolute right-16 bg-surface-container text-on-surface px-4 py-2 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 whitespace-nowrap shadow-md pointer-events-none text-sm border border-outline-variant/30">
+      Besoin d'aide ?
+    </div>
+  </button>
+</div>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>
+
+
